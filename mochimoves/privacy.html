@@ -37,6 +37,8 @@
   answers above. Your chosen name may be attached to your PostHog profile so support can recognise you; it is never
   sent to Google Analytics. Body measurements and progress photos are never sent. We do not use advertising
   identifiers and we do not track you across other companies' apps or websites.</p>
+  <p>If the app crashes, Firebase Crashlytics receives a crash report (the error, app version, device model, OS
+  version and a random installation ID) so we can fix the problem. Crash reports contain no workout, body or photo data.</p>
 
   <h2>4. Purchases</h2>
   <p>Payments are processed by Apple (App Store) or Google (Google Play). We never receive your card details. We use
@@ -49,6 +51,7 @@
       <tr><td>Apple / Google</td><td>Payments</td><td>Purchase info</td></tr>
       <tr><td>RevenueCat</td><td>Subscription status</td><td>Random user ID, receipts</td></tr>
       <tr><td>Google Firebase</td><td>Anonymous profile, analytics, remote settings</td><td>Random ID, nickname, onboarding answers, workout counters, app events</td></tr>
+      <tr><td>Firebase Crashlytics</td><td>Crash reports</td><td>Random installation ID, error details, device model, OS version</td></tr>
       <tr><td>PostHog (US)</td><td>Product analytics</td><td>Random ID, app events, nickname, onboarding answers</td></tr>
     </table>
   </div>
